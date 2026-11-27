@@ -14,7 +14,7 @@ Feito com Laravel e Filament, junto com João Gabryel e orientação do Prof. Iu
 
 🏆 Viva Ciência 2026: 1º lugar em Ciências Biomédicas e da Saúde, 1º lugar no Prêmio Ciência que Transforma do Rotary Club, Prêmio Ciência Empreendedora do Sebrae e Prêmio UNITPAC Afya  
 🏆 1º lugar em Ciências da Saúde na 17ª JICE do IFTO (2026)      
-🏆 1º lugar em Ciências Biológicas e da Saúde no Viva Ciência 2025  
+🏆 1º lugar em Ciências Biomédicas e da Saúde no Viva Ciência 2025  
 🏆 3º lugar no Ideathon da Campus Party Goiás (2025)
 
 ### 📚 Norma Clara
@@ -47,7 +47,7 @@ Built with Laravel and Filament, together with João Gabryel and supervised by P
 
 🏆 Viva Ciência 2026: 1st place in Biomedical and Health Sciences, 1st place in the Rotary Club's Science That Transforms Award, Sebrae Entrepreneurial Science Award and UNITPAC Afya Award  
 🏆 1st place, Health Sciences – IFTO 17th JICE (2026)      
-🏆 1st place, Biological and Health Sciences – Viva Ciência 2025 science fair  
+🏆 1st place, Biomedical and Health Sciences – Viva Ciência 2025 science fair  
 🏆 3rd place – Campus Party Goiás Ideathon (2025)
 
 ### 📚 Norma Clara
